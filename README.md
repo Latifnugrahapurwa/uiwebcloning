@@ -71,3 +71,14 @@ Open **API Settings**, paste a Gemini API key, and select a model. The key is st
 - X Reply / Quote Feed
 - Blog / Tech Article Reader Comments
 - Custom HTML + Slot Mapper
+
+## Reference-matched review layouts
+
+The `Amazon US Product Review` and `Tokopedia / Marketplace ID` templates now use dedicated page layouts based on the supplied visual references:
+
+- Amazon: dark-green shopping header and sub-navigation, left customer-review column, right product details/rating distribution panel, and warm footer.
+- Tokopedia: promo strip and marketplace header, product navigation, buyer-rating summary, left review filters, center buyer-media/review list, and right quantity/checkout panel.
+
+Both layouts remain connected to the project data. Use **Inline Edit** to edit visible copy, **Generate Comments** to create synthetic sample entries, and the media upload controls to attach local images. The Tokopedia template keeps the existing `shopee-id-review` internal ID for compatibility with existing saved project backups.
+
+All generated reviews are synthetic demonstration content and should not be presented as genuine customer testimonials.
