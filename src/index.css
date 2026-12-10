@@ -17,3 +17,64 @@
 
 /* Allow reference layouts to use the full available browser viewport. */
 .browser-frame{max-width:none}.browser-content:has(.tokopedia-clone),.browser-content:has(.amazon-clone){padding:0}
+
+/* Amazon reference-scale corrections: preserve desktop proportions inside a narrow editor canvas. */
+.amazon-clone{width:100%;min-width:1200px;font-size:16px;overflow:visible}
+.am-header{height:77px;min-width:1200px;gap:24px;padding:0 24px;background:#00664f}
+.am-logo{font-size:38px;letter-spacing:-2.2px;min-width:126px}
+.am-deliver{font-size:13px;line-height:1.15}
+.am-search{height:50px;font-size:19px}
+.am-subnav{height:51px;padding:0 25px;gap:23px;font-size:16px}
+.am-content{grid-template-columns:minmax(0,1fr) 386px;gap:36px;padding:20px 24px 22px;min-height:560px}
+.am-reviews h1{font-size:34px;line-height:1.2;margin:0 0 14px}
+.am-review{padding:0 0 15px;margin:0 0 4px}
+.am-user{gap:14px;font-size:16px;margin-bottom:8px;min-height:40px}
+.am-user .avatar{width:40px;height:40px;flex:0 0 40px;font-size:15px}
+.am-title-line{gap:8px;font-size:19px;line-height:1.3}
+.am-title-line .stars{font-size:24px;letter-spacing:-2px}
+.am-title-line b{font-size:18px;line-height:1.3}
+.am-date{font-size:17px;line-height:1.35;margin:3px 0}
+.am-variant{font-size:15px;line-height:1.35;margin:4px 0 9px}
+.am-review>p{font-size:17px;line-height:1.43;margin:0 0 10px;max-width:100%}
+.am-helpful{font-size:16px;margin:8px 0}
+.am-actions button{font-size:16px;padding:9px 32px}
+.am-product-details h2{font-size:23px;line-height:1.25;margin:0 0 16px}
+.am-product{gap:15px;margin-bottom:12px}
+.am-product>div{width:72px;height:72px;flex:0 0 72px}
+.am-product img{width:70px;height:70px}
+.am-product p{font-size:18px;line-height:1.4}
+.am-average{font-size:22px;gap:13px;margin:10px 0}
+.am-average>span{font-size:28px;letter-spacing:-3px}
+.am-global{font-size:18px;margin:10px 0 25px}
+.am-bar-row{grid-template-columns:50px minmax(100px,1fr) 35px;gap:12px;margin:15px 0;font-size:17px}
+.am-bar-row>div{height:26px}
+.am-buy-options{margin-top:32px;padding:18px;font-size:17px;min-height:60px;display:grid;place-items:center}
+.am-back-top{height:51px;padding:16px;font-size:16px}
+.am-footer{min-height:134px;padding:34px 15px 20px;font-size:16px}
+.am-footer p{font-size:14px;margin:35px 0 0}
+/* The mobile switch deliberately opts out of the desktop minimum width. */
+.mobile-frame .amazon-clone{min-width:0;width:100%;font-size:14px}
+.mobile-frame .am-header{min-width:0;height:58px;gap:10px;padding:0 10px}
+.mobile-frame .am-logo{font-size:23px;min-width:82px}
+.mobile-frame .am-deliver,.mobile-frame .am-orders{display:none}
+.mobile-frame .am-lang,.mobile-frame .am-account{display:none}
+.mobile-frame .am-search{height:38px;min-width:0;font-size:13px}
+.mobile-frame .am-search>b{width:40px;font-size:23px}
+.mobile-frame .am-subnav{height:38px;padding:0 10px;gap:12px;font-size:11px}
+.mobile-frame .am-content{grid-template-columns:1fr;gap:18px;padding:15px 12px;min-height:0}
+.mobile-frame .am-reviews h1{font-size:24px}
+.mobile-frame .am-user{font-size:13px;gap:9px}
+.mobile-frame .am-user .avatar{width:32px;height:32px;flex-basis:32px}
+.mobile-frame .am-title-line,.mobile-frame .am-title-line b{font-size:14px}
+.mobile-frame .am-title-line .stars{font-size:18px}
+.mobile-frame .am-date,.mobile-frame .am-variant{font-size:12px}
+.mobile-frame .am-review>p{font-size:13px}
+.mobile-frame .am-helpful{font-size:12px}
+.mobile-frame .am-product-details{border-top:1px solid #ddd;padding-top:16px}
+.mobile-frame .am-product p{font-size:14px}
+.mobile-frame .am-average{font-size:17px}
+.mobile-frame .am-average>span{font-size:22px}
+.mobile-frame .am-global,.mobile-frame .am-bar-row{font-size:13px}
+.mobile-frame .am-bar-row>div{height:18px}
+.mobile-frame .am-footer{font-size:11px}
+.mobile-frame .am-footer p{font-size:10px}
